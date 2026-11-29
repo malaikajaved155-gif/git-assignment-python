@@ -43,6 +43,3 @@ small feature of your choice:
 - File names must start with your name.
 - Your code must run without errors (`python students/yourname.py`).
 - Use clear commit messages.
-
-## Deadline
-(write your date here)
