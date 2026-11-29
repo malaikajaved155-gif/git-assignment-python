@@ -8,7 +8,7 @@ Practice the full Git workflow: fork, clone, branch, commit, push, pull request.
 ## Steps
 1. Click **Fork** (top right) to copy this repo to your account.
 2. Clone YOUR fork:
-   git clone https://github.com/YOUR-USERNAME/git-assignment-python.git
+   git clone <ssh url>
    cd git-assignment-python
 3. Create your branch (use your name):
    git checkout -b feature-yourname
